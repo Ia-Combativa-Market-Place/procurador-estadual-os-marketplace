@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "procurador-estadual-os-marketplace",
+  "description": "Marketplace oficial do Procurador Estadual OS, para advocacia pública dos Estados.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "procurador-estadual-os",
+      "source": "./procurador-estadual-os",
+      "description": "Sistema operacional do procurador estadual: prerrogativas fazendárias, execução fiscal, defesa do ente, parecer consultivo, tributos estaduais, controle externo e controle de vigência.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
