@@ -1,6 +1,6 @@
 # Procurador Estadual OS — marketplace
 
-Marketplace local do plugin **Procurador Estadual OS**, voltado à advocacia pública dos Estados.
+Marketplace oficial do plugin **Procurador Estadual OS**, voltado à advocacia pública dos Estados.
 
 ## Instalação
 
